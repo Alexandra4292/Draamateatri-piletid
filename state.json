@@ -1,11 +1,10 @@
 {
   "last_confirm": "2026-11-30",
   "productions": {
-    "141493": "Ükskord Liibanonis",
-    "132769": "Skalpell",
-    "69885": "Vaimude tund Koidula tänavas",
     "97714": "Lehman Brothers",
     "144945": "Maag",
+    "69885": "Vaimude tund Koidula tänavas",
+    "141493": "Ükskord Liibanonis",
     "142130": "Kõrvaltegelased",
     "135043": "Ringkäik Eesti Draamateatris",
     "124614": "12 vihast meest",
@@ -14,6 +13,7 @@
     "153943": "Mets",
     "115138": "Solist",
     "122639": "Café Théâtral",
+    "132769": "Skalpell",
     "147876": "Hamlet",
     "121675": "Võõrad",
     "149249": "500 aastat sõprust",
@@ -27,27 +27,6 @@
     "155163": "Lavalised segadused"
   },
   "events": {
-    "141493|30.11.2026|19:00": {
-      "pid": "141493",
-      "title": "Ükskord Liibanonis",
-      "date": "30.11.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "132769|30.11.2026|19:00": {
-      "pid": "132769",
-      "title": "Skalpell",
-      "date": "30.11.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "69885|30.11.2026|19:00": {
-      "pid": "69885",
-      "title": "Vaimude tund Koidula tänavas",
-      "date": "30.11.2026",
-      "time": "19:00",
-      "link": null
-    },
     "97714|01.12.2026|19:00": {
       "pid": "97714",
       "title": "Lehman Brothers",
@@ -263,7 +242,7 @@
       "title": "Caligula",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153675/buy"
     },
     "144945|16.12.2026|19:00": {
       "pid": "144945",
