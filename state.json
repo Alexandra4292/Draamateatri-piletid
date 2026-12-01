@@ -1,9 +1,6 @@
 {
   "last_confirm": "2026-12-01",
   "productions": {
-    "97714": "Lehman Brothers",
-    "144945": "Maag",
-    "69885": "Vaimude tund Koidula tänavas",
     "141493": "Ükskord Liibanonis",
     "142130": "Kõrvaltegelased",
     "135043": "Ringkäik Eesti Draamateatris",
@@ -22,32 +19,14 @@
     "143097": "Eneseabiõpik",
     "130852": "B-koondis",
     "145868": "Caligula",
+    "144945": "Maag",
     "148203": "Ühe naise võitlused ja metamorfoosid",
+    "69885": "Vaimude tund Koidula tänavas",
+    "97714": "Lehman Brothers",
     "57427": "Pangalaen",
     "155163": "Lavalised segadused"
   },
   "events": {
-    "97714|01.12.2026|19:00": {
-      "pid": "97714",
-      "title": "Lehman Brothers",
-      "date": "01.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "144945|01.12.2026|19:00": {
-      "pid": "144945",
-      "title": "Maag",
-      "date": "01.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "69885|01.12.2026|19:00": {
-      "pid": "69885",
-      "title": "Vaimude tund Koidula tänavas",
-      "date": "01.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "141493|02.12.2026|19:00": {
       "pid": "141493",
       "title": "Ükskord Liibanonis",
@@ -130,7 +109,7 @@
       "title": "Skalpell",
       "date": "07.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153730/buy"
     },
     "147876|08.12.2026|19:00": {
       "pid": "147876",
@@ -186,7 +165,7 @@
       "title": "Erakõnelused",
       "date": "11.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153685/buy"
+      "link": null
     },
     "133432|12.12.2026|11:00": {
       "pid": "133432",
