@@ -1,7 +1,6 @@
 {
   "last_confirm": "2026-12-03",
   "productions": {
-    "135043": "Ringkäik Eesti Draamateatris",
     "141493": "Ükskord Liibanonis",
     "142130": "Kõrvaltegelased",
     "124614": "12 vihast meest",
@@ -20,6 +19,7 @@
     "130852": "B-koondis",
     "145868": "Caligula",
     "144945": "Maag",
+    "135043": "Ringkäik Eesti Draamateatris",
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "69885": "Vaimude tund Koidula tänavas",
     "97714": "Lehman Brothers",
@@ -27,13 +27,6 @@
     "155163": "Lavalised segadused"
   },
   "events": {
-    "135043|03.12.2026|16:00": {
-      "pid": "135043",
-      "title": "Ringkäik Eesti Draamateatris",
-      "date": "03.12.2026",
-      "time": "16:00",
-      "link": null
-    },
     "141493|03.12.2026|19:00": {
       "pid": "141493",
       "title": "Ükskord Liibanonis",
