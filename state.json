@@ -158,7 +158,7 @@
       "title": "Eneseabiõpik",
       "date": "14.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153678/buy"
+      "link": null
     },
     "130852|14.12.2026|19:00": {
       "pid": "130852",
@@ -186,7 +186,7 @@
       "title": "Caligula",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153675/buy"
     },
     "144945|16.12.2026|19:00": {
       "pid": "144945",
@@ -855,9 +855,8 @@
     }
   },
   "notified": {
-    "https://www.piletimaailm.com/performances/153942/buy": "2026-12-01T21:10:53+02:00",
     "https://www.piletimaailm.com/performances/152975/buy": "2026-12-02T14:50:41+02:00",
-    "https://www.piletimaailm.com/performances/153675/buy": "2026-12-01T22:20:41+02:00",
+    "https://www.piletimaailm.com/performances/153675/buy": "2026-12-03T21:10:55+02:00",
     "https://www.piletimaailm.com/performances/153679/buy": "2026-12-03T10:50:45+02:00",
     "https://www.piletimaailm.com/performances/153940/buy": "2026-12-01T22:40:44+02:00",
     "https://www.piletimaailm.com/performances/153843/buy": "2026-12-03T17:10:52+02:00",
