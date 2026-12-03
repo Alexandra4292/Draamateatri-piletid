@@ -1,8 +1,6 @@
 {
   "last_confirm": "2026-12-03",
   "productions": {
-    "141493": "Ükskord Liibanonis",
-    "142130": "Kõrvaltegelased",
     "124614": "12 vihast meest",
     "147827": "Prima facie",
     "152226": "Tõde ja õigus",
@@ -23,24 +21,12 @@
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "69885": "Vaimude tund Koidula tänavas",
     "97714": "Lehman Brothers",
+    "142130": "Kõrvaltegelased",
     "57427": "Pangalaen",
+    "141493": "Ükskord Liibanonis",
     "155163": "Lavalised segadused"
   },
   "events": {
-    "141493|03.12.2026|19:00": {
-      "pid": "141493",
-      "title": "Ükskord Liibanonis",
-      "date": "03.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "142130|03.12.2026|19:00": {
-      "pid": "142130",
-      "title": "Kõrvaltegelased",
-      "date": "03.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "124614|04.12.2026|19:00": {
       "pid": "124614",
       "title": "12 vihast meest",
@@ -172,7 +158,7 @@
       "title": "Eneseabiõpik",
       "date": "14.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153678/buy"
+      "link": null
     },
     "130852|14.12.2026|19:00": {
       "pid": "130852",
