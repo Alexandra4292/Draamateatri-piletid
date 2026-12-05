@@ -1,5 +1,5 @@
 {
-  "last_confirm": "2026-12-04",
+  "last_confirm": "2026-12-05",
   "productions": {
     "152226": "Tõde ja õigus",
     "153943": "Mets",
@@ -60,7 +60,7 @@
       "title": "Skalpell",
       "date": "07.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153730/buy"
+      "link": null
     },
     "147876|08.12.2026|19:00": {
       "pid": "147876",
@@ -102,7 +102,7 @@
       "title": "Võõrad",
       "date": "10.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153744/buy"
+      "link": null
     },
     "149249|11.12.2026|19:00": {
       "pid": "149249",
