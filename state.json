@@ -46,7 +46,7 @@
       "title": "Hamlet",
       "date": "08.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153843/buy"
     },
     "153943|08.12.2026|19:00": {
       "pid": "153943",
@@ -831,6 +831,7 @@
     "https://www.piletimaailm.com/performances/153730/buy": "2026-12-04T22:50:41+02:00",
     "https://www.piletimaailm.com/performances/153744/buy": "2026-12-04T22:50:41+02:00",
     "https://www.piletimaailm.com/performances/153731/buy": "2026-12-05T12:20:39+02:00",
-    "https://www.piletimaailm.com/performances/153672/buy": "2026-12-05T20:40:40+02:00"
+    "https://www.piletimaailm.com/performances/153672/buy": "2026-12-05T20:40:40+02:00",
+    "https://www.piletimaailm.com/performances/153843/buy": "2026-12-05T21:20:40+02:00"
   }
 }
