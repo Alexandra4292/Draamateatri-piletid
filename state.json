@@ -1,12 +1,10 @@
 {
   "last_confirm": "2026-12-05",
   "productions": {
-    "152226": "Tõde ja õigus",
-    "153943": "Mets",
-    "115138": "Solist",
     "122639": "Café Théâtral",
     "132769": "Skalpell",
     "147876": "Hamlet",
+    "153943": "Mets",
     "121675": "Võõrad",
     "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
@@ -15,9 +13,11 @@
     "130852": "B-koondis",
     "145868": "Caligula",
     "144945": "Maag",
+    "115138": "Solist",
     "135043": "Ringkäik Eesti Draamateatris",
     "147827": "Prima facie",
     "148203": "Ühe naise võitlused ja metamorfoosid",
+    "152226": "Tõde ja õigus",
     "124614": "12 vihast meest",
     "69885": "Vaimude tund Koidula tänavas",
     "97714": "Lehman Brothers",
@@ -27,27 +27,6 @@
     "155163": "Lavalised segadused"
   },
   "events": {
-    "152226|05.12.2026|19:00": {
-      "pid": "152226",
-      "title": "Tõde ja õigus",
-      "date": "05.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "153943|05.12.2026|19:00": {
-      "pid": "153943",
-      "title": "Mets",
-      "date": "05.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "115138|05.12.2026|19:00": {
-      "pid": "115138",
-      "title": "Solist",
-      "date": "05.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "122639|07.12.2026|19:00": {
       "pid": "122639",
       "title": "Café Théâtral",
