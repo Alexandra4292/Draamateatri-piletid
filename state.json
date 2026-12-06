@@ -1,5 +1,5 @@
 {
-  "last_confirm": "2026-12-05",
+  "last_confirm": "2026-12-06",
   "productions": {
     "122639": "Café Théâtral",
     "132769": "Skalpell",
@@ -46,7 +46,7 @@
       "title": "Hamlet",
       "date": "08.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153843/buy"
+      "link": null
     },
     "153943|08.12.2026|19:00": {
       "pid": "153943",
@@ -821,8 +821,6 @@
   },
   "notified": {
     "https://www.piletimaailm.com/performances/152975/buy": "2026-12-04T14:01:06+02:00",
-    "https://www.piletimaailm.com/performances/153675/buy": "2026-12-04T06:01:12+02:00",
-    "https://www.piletimaailm.com/performances/153676/buy": "2026-12-04T06:01:12+02:00",
     "https://www.piletimaailm.com/performances/153948/buy": "2026-12-04T22:31:10+02:00",
     "https://www.piletimaailm.com/performances/153949/buy": "2026-12-04T09:40:43+02:00",
     "https://www.piletimaailm.com/performances/153971/buy": "2026-12-04T17:10:41+02:00",
