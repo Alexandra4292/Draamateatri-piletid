@@ -60,7 +60,7 @@
       "title": "Café Théâtral",
       "date": "10.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153672/buy"
     },
     "121675|10.12.2026|19:00": {
       "pid": "121675",
@@ -807,7 +807,7 @@
   },
   "notified": {
     "https://www.piletimaailm.com/performances/153942/buy": "2026-12-07T12:01:16+02:00",
-    "https://www.piletimaailm.com/performances/153672/buy": "2026-12-07T18:20:42+02:00",
+    "https://www.piletimaailm.com/performances/153672/buy": "2026-12-07T22:20:42+02:00",
     "https://www.piletimaailm.com/performances/153843/buy": "2026-12-07T18:10:42+02:00",
     "https://www.piletimaailm.com/performances/153676/buy": "2026-12-07T06:01:06+02:00",
     "https://www.piletimaailm.com/performances/153730/buy": "2026-12-07T16:10:44+02:00",
