@@ -145,37 +145,50 @@ PM_SEATS_RE = re.compile(r"(?:Available seats|Vabu kohti|Vapaita paikkoja)\s*:\s
 PM_ID_RE = re.compile(r"performances/(\d+)")
 
 
-def verify_seats(e):
-    """Kontrollib Piletimaailmast, kas etendusel on tegelikult vabu kohti.
-    Tagastab kohtade arvu või None, kui kontrollida ei õnnestunud."""
-    m = PM_ID_RE.search(e.get("link") or "")
-    if not m:
-        return None
-    url = f"https://www.piletimaailm.com/performances/{m.group(1)}?lang=en_US"
-    try:
-        html = requests.get(url, headers=PM_HEADERS, timeout=20).text
-    except requests.RequestException as err:
-        print(f"    Piletimaailma kontroll ebaõnnestus: {err}")
-        return None
-    text = BeautifulSoup(html, "html.parser").get_text("\n")
+def _seats_from_page(url):
+    """Loeb Piletimaailma lehelt {"PP.KK.AAAA HH:MM": vabu_kohti}."""
+    html = requests.get(url, headers=PM_HEADERS, timeout=20).text
+    soup = BeautifulSoup(html, "html.parser")
+    text = soup.get_text("\n")
     seats_by_show, current = {}, None
     for line in (l.strip() for l in text.splitlines()):
         if not line:
             continue
         d = PM_DATE_RE.search(line)
         if d and len(line) < 40:
-            current = f"{d.group(1)} {int(d.group(2).split(':')[0]):02d}:{d.group(2).split(':')[1]}"
+            h, mnt = d.group(2).split(":")
+            current = f"{d.group(1)} {int(h):02d}:{mnt}"
             continue
         s = PM_SEATS_RE.search(line)
-        if s:
+        if s and current:
             seats_by_show[current] = int(s.group(1))
             current = None
+    if not seats_by_show:
+        title = soup.title.get_text(strip=True) if soup.title else "-"
+        snippet = " ".join(text.split())[:200]
+        print(f"    [silumine] {url} | pealkiri: {title} | pikkus: {len(html)} | algus: {snippet}")
+    return seats_by_show
+
+
+def verify_seats(e):
+    """Kontrollib Piletimaailmast, kas etendusel on tegelikult vabu kohti.
+    Tagastab kohtade arvu või None, kui kontrollida ei õnnestunud."""
     wanted = f"{e['date']} {e['time']}"
-    if wanted in seats_by_show:
-        return seats_by_show[wanted]
-    if len(seats_by_show) == 1:
-        return next(iter(seats_by_show.values()))
-    print(f"    Piletimaailmast ei leitud selle etenduse kohti ({len(seats_by_show)} kirjet)")
+    urls = [f"https://www.piletimaailm.com/performances/{e['pid']}?lang=en_US"]  # lavastuse leht
+    m = PM_ID_RE.search(e.get("link") or "")
+    if m:
+        urls.append(f"https://www.piletimaailm.com/performances/{m.group(1)}?lang=en_US")  # etenduse leht
+    for url in urls:
+        try:
+            seats_by_show = _seats_from_page(url)
+        except requests.RequestException as err:
+            print(f"    Piletimaailma kontroll ebaõnnestus ({url}): {err}")
+            continue
+        if wanted in seats_by_show:
+            return seats_by_show[wanted]
+        if len(seats_by_show) == 1 and url != urls[0]:
+            return next(iter(seats_by_show.values()))
+        print(f"    {url}: etendust {wanted} ei leitud ({len(seats_by_show)} kuupäeva)")
     return None
 
 
