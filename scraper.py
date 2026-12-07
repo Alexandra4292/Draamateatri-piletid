@@ -79,27 +79,104 @@ def parse_schedule(html, now):
     return {f"{e['pid']}|{e['date']}|{e['time']}": e for e in events}
 
 
-def send_notification(text, click_url=None, title="Draamateatri piletid"):
-    topic = os.environ.get("NTFY_TOPIC")
-    if not topic:
-        print("NTFY_TOPIC puudub, sõnum oleks olnud:\n" + text)
-        return
+def _chunks(text, limit=3500):
     chunks, buf = [], ""
     for block in text.split("\n\n"):
-        if len((buf + block).encode("utf-8")) > 3500:
+        if buf and len((buf + block).encode("utf-8")) > limit:
             chunks.append(buf)
             buf = ""
         buf += block + "\n\n"
     chunks.append(buf)
+    return [c.strip() for c in chunks if c.strip()]
+
+
+def send_telegram(text, click_url=None, title="Draamateatri piletid"):
+    token = os.environ.get("TELEGRAM_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        return False
+    for i, chunk in enumerate(_chunks(text), 1):
+        payload = {"chat_id": chat_id, "text": f"🎭 {title}\n\n{chunk}",
+                   "disable_web_page_preview": True}
+        if click_url and i == 1:
+            payload["reply_markup"] = {"inline_keyboard": [[{"text": "🎟 Osta pilet", "url": click_url}]]}
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", json=payload, timeout=30)
+        r.raise_for_status()
+        time.sleep(1)
+    return True
+
+
+def send_ntfy(text, click_url=None, title="Draamateatri piletid"):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        return False
+    chunks = _chunks(text)
     for i, chunk in enumerate(chunks, 1):
         headers = {"Title": title + (f" ({i}/{len(chunks)})" if len(chunks) > 1 else ""),
-                   "Tags": "performing_arts"}
+                   "Tags": "performing_arts", "Priority": "high"}
         if click_url:
             headers["Click"] = click_url
-        r = requests.post(f"https://ntfy.sh/{topic}", data=chunk.strip().encode("utf-8"),
+        r = requests.post(f"https://ntfy.sh/{topic}", data=chunk.encode("utf-8"),
                           headers=headers, timeout=30)
         r.raise_for_status()
         time.sleep(1)
+    return True
+
+
+def send_notification(text, click_url=None, title="Draamateatri piletid"):
+    """Saadab teate Telegrami ja/või ntfy-sse - kumb on seadistatud."""
+    sent = False
+    for sender in (send_telegram, send_ntfy):
+        try:
+            sent = sender(text, click_url, title) or sent
+        except requests.RequestException as e:
+            print(f"Saatmine ebaõnnestus ({sender.__name__}): {e}")
+    if not sent:
+        print("Ühtegi teavituskanalit pole seadistatud, sõnum oleks olnud:\n" + text)
+
+
+PM_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept-Language": "et,en;q=0.8",
+}
+PM_DATE_RE = re.compile(r"(\d{2}\.\d{2}\.\d{4})\s+(\d{1,2}:\d{2})")
+PM_SEATS_RE = re.compile(r"(?:Available seats|Vabu kohti|Vapaita paikkoja)\s*:\s*(\d+)", re.I)
+PM_ID_RE = re.compile(r"performances/(\d+)")
+
+
+def verify_seats(e):
+    """Kontrollib Piletimaailmast, kas etendusel on tegelikult vabu kohti.
+    Tagastab kohtade arvu või None, kui kontrollida ei õnnestunud."""
+    m = PM_ID_RE.search(e.get("link") or "")
+    if not m:
+        return None
+    url = f"https://www.piletimaailm.com/performances/{m.group(1)}?lang=en_US"
+    try:
+        html = requests.get(url, headers=PM_HEADERS, timeout=20).text
+    except requests.RequestException as err:
+        print(f"    Piletimaailma kontroll ebaõnnestus: {err}")
+        return None
+    text = BeautifulSoup(html, "html.parser").get_text("\n")
+    seats_by_show, current = {}, None
+    for line in (l.strip() for l in text.splitlines()):
+        if not line:
+            continue
+        d = PM_DATE_RE.search(line)
+        if d and len(line) < 40:
+            current = f"{d.group(1)} {int(d.group(2).split(':')[0]):02d}:{d.group(2).split(':')[1]}"
+            continue
+        s = PM_SEATS_RE.search(line)
+        if s:
+            seats_by_show[current] = int(s.group(1))
+            current = None
+    wanted = f"{e['date']} {e['time']}"
+    if wanted in seats_by_show:
+        return seats_by_show[wanted]
+    if len(seats_by_show) == 1:
+        return next(iter(seats_by_show.values()))
+    print(f"    Piletimaailmast ei leitud selle etenduse kohti ({len(seats_by_show)} kirjet)")
+    return None
 
 
 def sort_key(e):
@@ -109,6 +186,8 @@ def sort_key(e):
 def fmt(e):
     when = f"{e['date']} kell {e['time']}" if e["time"] else e["date"]
     line = f"{e['title']}\n{when}"
+    if e.get("seats"):
+        line += f"\nVabu kohti: {e['seats']}"
     return line + (f"\nOsta: {e['link']}" if e["link"] else "\n(pileteid veel müügis pole)")
 
 
@@ -185,6 +264,20 @@ def main():
             elif not old.get("link"):
                 returned.append(e)
 
+    # Kontrolli Piletimaailmast, kas kohti on päriselt vabu, enne kui teatame
+    for lst in (returned, new_sale):
+        keep = []
+        for e in lst:
+            seats = verify_seats(e)
+            print(f"  Kontroll: {e['date']} {e['time']} {e['title']} -> vabu kohti: "
+                  f"{'teadmata' if seats is None else seats}")
+            if seats == 0:
+                e["link"] = None  # loeme välja müüduks; kui kohad vabanevad, teatame siis
+                continue
+            e["seats"] = seats
+            keep.append(e)
+        lst[:] = keep
+
     parts = []
     if returned:
         parts.append("🎟 VABANESID PILETID (oli välja müüdud):")
@@ -213,6 +306,8 @@ def main():
             f"uusi muudatusi pole. Annan teada, kui midagi lisandub."
         )
 
+    for e in events.values():
+        e.pop("seats", None)
     notified = {k: v for k, v in notified.items()
                 if (now - datetime.fromisoformat(v)).total_seconds() < 2 * 86400}
     new_state = {"last_confirm": today, "productions": productions,
