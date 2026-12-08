@@ -1,13 +1,13 @@
 {
   "last_confirm": "2026-12-08",
   "productions": {
-    "147876": "Hamlet",
-    "153943": "Mets",
     "122639": "Café Théâtral",
     "121675": "Võõrad",
     "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
     "133432": "Jõulusahver",
+    "147876": "Hamlet",
+    "153943": "Mets",
     "143097": "Eneseabiõpik",
     "130852": "B-koondis",
     "145868": "Caligula",
@@ -27,20 +27,6 @@
     "155163": "Lavalised segadused"
   },
   "events": {
-    "147876|08.12.2026|19:00": {
-      "pid": "147876",
-      "title": "Hamlet",
-      "date": "08.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "153943|08.12.2026|19:00": {
-      "pid": "153943",
-      "title": "Mets",
-      "date": "08.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "122639|09.12.2026|19:00": {
       "pid": "122639",
       "title": "Café Théâtral",
