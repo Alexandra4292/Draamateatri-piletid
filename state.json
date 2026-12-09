@@ -24,7 +24,7 @@
     "142130": "Kõrvaltegelased",
     "57427": "Pangalaen",
     "141493": "Ükskord Liibanonis",
-    "155163": "Lavalised segadused esietendus"
+    "155163": "Lavalised segadused"
   },
   "events": {
     "122639|09.12.2026|19:00": {
@@ -701,7 +701,7 @@
     },
     "155163|20.02.2027|19:00": {
       "pid": "155163",
-      "title": "Lavalised segadused esietendus",
+      "title": "Lavalised segadused",
       "date": "20.02.2027",
       "time": "19:00",
       "link": null
