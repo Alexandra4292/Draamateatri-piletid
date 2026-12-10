@@ -32,7 +32,7 @@
       "title": "Café Théâtral",
       "date": "10.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153672/buy"
+      "link": null
     },
     "121675|10.12.2026|19:00": {
       "pid": "121675",
@@ -214,7 +214,7 @@
       "title": "Caligula",
       "date": "13.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154976/buy"
     },
     "147827|13.01.2027|19:00": {
       "pid": "147827",
@@ -785,7 +785,7 @@
     "https://www.piletimaailm.com/performances/153678/buy": "2026-12-08T17:01:13+02:00",
     "https://www.piletimaailm.com/performances/153679/buy": "2026-12-08T17:01:13+02:00",
     "https://www.piletimaailm.com/performances/155018/buy": "2026-12-08T17:20:42+02:00",
-    "https://www.piletimaailm.com/performances/154976/buy": "2026-12-09T22:01:06+02:00",
+    "https://www.piletimaailm.com/performances/154976/buy": "2026-12-10T09:50:39+02:00",
     "https://www.piletimaailm.com/performances/153940/buy": "2026-12-09T11:40:42+02:00",
     "https://www.piletimaailm.com/performances/153675/buy": "2026-12-09T16:10:50+02:00",
     "https://www.piletimaailm.com/performances/153676/buy": "2026-12-09T19:30:54+02:00",
