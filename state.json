@@ -1,8 +1,6 @@
 {
   "last_confirm": "2026-12-10",
   "productions": {
-    "122639": "Café Théâtral",
-    "121675": "Võõrad",
     "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
     "133432": "Jõulusahver",
@@ -20,6 +18,8 @@
     "152226": "Tõde ja õigus",
     "124614": "12 vihast meest",
     "69885": "Vaimude tund Koidula tänavas",
+    "122639": "Café Théâtral",
+    "121675": "Võõrad",
     "97714": "Lehman Brothers",
     "142130": "Kõrvaltegelased",
     "57427": "Pangalaen",
@@ -27,26 +27,12 @@
     "155163": "Lavalised segadused"
   },
   "events": {
-    "122639|10.12.2026|19:00": {
-      "pid": "122639",
-      "title": "Café Théâtral",
-      "date": "10.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "121675|10.12.2026|19:00": {
-      "pid": "121675",
-      "title": "Võõrad",
-      "date": "10.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "149249|11.12.2026|19:00": {
       "pid": "149249",
       "title": "500 aastat sõprust",
       "date": "11.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/152981/buy"
+      "link": null
     },
     "124712|11.12.2026|19:00": {
       "pid": "124712",
