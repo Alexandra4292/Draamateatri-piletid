@@ -1,8 +1,6 @@
 {
   "last_confirm": "2026-12-11",
   "productions": {
-    "149249": "500 aastat sõprust",
-    "124712": "Erakõnelused",
     "133432": "Jõulusahver",
     "147876": "Hamlet",
     "153943": "Mets",
@@ -13,11 +11,13 @@
     "115138": "Solist",
     "135043": "Ringkäik Eesti Draamateatris",
     "147827": "Prima facie",
+    "149249": "500 aastat sõprust",
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "132769": "Skalpell",
     "152226": "Tõde ja õigus",
     "124614": "12 vihast meest",
     "69885": "Vaimude tund Koidula tänavas",
+    "124712": "Erakõnelused",
     "122639": "Café Théâtral",
     "121675": "Võõrad",
     "97714": "Lehman Brothers",
@@ -28,20 +28,6 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "149249|11.12.2026|19:00": {
-      "pid": "149249",
-      "title": "500 aastat sõprust",
-      "date": "11.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "124712|11.12.2026|19:00": {
-      "pid": "124712",
-      "title": "Erakõnelused",
-      "date": "11.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "133432|12.12.2026|11:00": {
       "pid": "133432",
       "title": "Jõulusahver",
@@ -54,7 +40,7 @@
       "title": "Hamlet",
       "date": "12.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153690/buy"
     },
     "153943|12.12.2026|19:00": {
       "pid": "153943",
