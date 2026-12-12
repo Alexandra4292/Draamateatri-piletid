@@ -1,8 +1,6 @@
 {
   "last_confirm": "2026-12-12",
   "productions": {
-    "147876": "Hamlet",
-    "153943": "Mets",
     "143097": "Eneseabiõpik",
     "130852": "B-koondis",
     "145868": "Caligula",
@@ -12,6 +10,7 @@
     "147827": "Prima facie",
     "149249": "500 aastat sõprust",
     "148203": "Ühe naise võitlused ja metamorfoosid",
+    "147876": "Hamlet",
     "132769": "Skalpell",
     "152226": "Tõde ja õigus",
     "124614": "12 vihast meest",
@@ -22,25 +21,12 @@
     "97714": "Lehman Brothers",
     "142130": "Kõrvaltegelased",
     "57427": "Pangalaen",
+    "153943": "Mets",
     "141493": "Ükskord Liibanonis",
     "155163": "Lavalised segadused",
     "135039": "Rahamaa"
   },
   "events": {
-    "147876|12.12.2026|19:00": {
-      "pid": "147876",
-      "title": "Hamlet",
-      "date": "12.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "153943|12.12.2026|19:00": {
-      "pid": "153943",
-      "title": "Mets",
-      "date": "12.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "143097|14.12.2026|19:00": {
       "pid": "143097",
       "title": "Eneseabiõpik",
@@ -74,7 +60,7 @@
       "title": "Caligula",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153675/buy"
+      "link": null
     },
     "144945|16.12.2026|19:00": {
       "pid": "144945",
@@ -88,7 +74,7 @@
       "title": "Solist",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153940/buy"
+      "link": null
     },
     "135043|17.12.2026|16:00": {
       "pid": "135043",
