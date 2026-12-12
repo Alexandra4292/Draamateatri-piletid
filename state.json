@@ -1,7 +1,6 @@
 {
   "last_confirm": "2026-12-12",
   "productions": {
-    "133432": "Jõulusahver",
     "147876": "Hamlet",
     "153943": "Mets",
     "143097": "Eneseabiõpik",
@@ -28,19 +27,12 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "133432|12.12.2026|11:00": {
-      "pid": "133432",
-      "title": "Jõulusahver",
-      "date": "12.12.2026",
-      "time": "11:00",
-      "link": "https://www.piletimaailm.com/performances/155417/buy"
-    },
     "147876|12.12.2026|19:00": {
       "pid": "147876",
       "title": "Hamlet",
       "date": "12.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153690/buy"
+      "link": null
     },
     "153943|12.12.2026|19:00": {
       "pid": "153943",
