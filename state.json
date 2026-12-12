@@ -74,7 +74,7 @@
       "title": "Caligula",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153675/buy"
+      "link": null
     },
     "144945|16.12.2026|19:00": {
       "pid": "144945",
@@ -88,7 +88,7 @@
       "title": "Solist",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153940/buy"
     },
     "135043|17.12.2026|16:00": {
       "pid": "135043",
@@ -826,6 +826,7 @@
     "https://www.piletimaailm.com/performances/153941/buy": "2026-12-12T14:40:43+02:00",
     "https://www.piletimaailm.com/performances/155417/buy": "2026-12-12T12:40:44+02:00",
     "https://www.piletimaailm.com/performances/153679/buy": "2026-12-12T16:10:39+02:00",
-    "https://www.piletimaailm.com/performances/153678/buy": "2026-12-12T15:50:38+02:00"
+    "https://www.piletimaailm.com/performances/153678/buy": "2026-12-12T15:50:38+02:00",
+    "https://www.piletimaailm.com/performances/153940/buy": "2026-12-12T18:30:55+02:00"
   }
 }
