@@ -1,7 +1,6 @@
 {
   "last_confirm": "2026-12-12",
   "productions": {
-    "133432": "Jõulusahver",
     "147876": "Hamlet",
     "153943": "Mets",
     "143097": "Eneseabiõpik",
@@ -28,13 +27,6 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "133432|12.12.2026|16:00": {
-      "pid": "133432",
-      "title": "Jõulusahver",
-      "date": "12.12.2026",
-      "time": "16:00",
-      "link": "https://www.piletimaailm.com/performances/155417/buy"
-    },
     "147876|12.12.2026|19:00": {
       "pid": "147876",
       "title": "Hamlet",
@@ -68,7 +60,7 @@
       "title": "Eneseabiõpik",
       "date": "15.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153679/buy"
     },
     "130852|15.12.2026|19:00": {
       "pid": "130852",
@@ -82,7 +74,7 @@
       "title": "Caligula",
       "date": "16.12.2026",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153675/buy"
+      "link": null
     },
     "144945|16.12.2026|19:00": {
       "pid": "144945",
@@ -834,7 +826,7 @@
     "https://www.piletimaailm.com/performances/153685/buy": "2026-12-11T14:50:46+02:00",
     "https://www.piletimaailm.com/performances/153941/buy": "2026-12-12T14:40:43+02:00",
     "https://www.piletimaailm.com/performances/155417/buy": "2026-12-12T12:40:44+02:00",
-    "https://www.piletimaailm.com/performances/153679/buy": "2026-12-12T13:01:14+02:00",
+    "https://www.piletimaailm.com/performances/153679/buy": "2026-12-12T16:10:39+02:00",
     "https://www.piletimaailm.com/performances/153678/buy": "2026-12-12T15:50:38+02:00"
   }
 }
