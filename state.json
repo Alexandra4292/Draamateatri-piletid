@@ -45,14 +45,14 @@
       "title": "Prima facie",
       "date": "17.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/152976/buy"
     },
     "115138|17.12.2026|19:00": {
       "pid": "115138",
       "title": "Solist",
       "date": "17.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/153941/buy"
     },
     "149249|18.12.2026|19:00": {
       "pid": "149249",
@@ -66,7 +66,7 @@
       "title": "Ühe naise võitlused ja metamorfoosid",
       "date": "18.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/152980/buy"
     },
     "147876|19.12.2026|19:00": {
       "pid": "147876",
@@ -136,7 +136,7 @@
       "title": "Hamlet",
       "date": "14.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154985/buy"
     },
     "132769|14.01.2027|19:00": {
       "pid": "132769",
@@ -164,7 +164,7 @@
       "title": "Ühe naise võitlused ja metamorfoosid",
       "date": "16.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/155044/buy"
     },
     "69885|16.01.2027|19:00": {
       "pid": "69885",
@@ -751,9 +751,9 @@
   "notified": {
     "https://www.piletimaailm.com/performances/153675/buy": "2026-12-16T15:20:38+02:00",
     "https://www.piletimaailm.com/performances/153676/buy": "2026-12-16T22:01:13+02:00",
-    "https://www.piletimaailm.com/performances/153941/buy": "2026-12-16T12:40:40+02:00",
+    "https://www.piletimaailm.com/performances/153941/buy": "2026-12-16T22:12:10+02:00",
     "https://www.piletimaailm.com/performances/153679/buy": "2026-12-15T12:20:39+02:00",
-    "https://www.piletimaailm.com/performances/152976/buy": "2026-12-15T14:10:38+02:00",
+    "https://www.piletimaailm.com/performances/152976/buy": "2026-12-16T22:12:10+02:00",
     "https://www.piletimaailm.com/performances/152978/buy": "2026-12-16T20:31:00+02:00",
     "https://www.piletimaailm.com/performances/154978/buy": "2026-12-16T21:40:40+02:00",
     "https://www.piletimaailm.com/performances/153940/buy": "2026-12-16T18:01:15+02:00",
@@ -761,6 +761,8 @@
     "https://www.piletimaailm.com/performances/153726/buy": "2026-12-16T16:10:41+02:00",
     "https://www.piletimaailm.com/performances/153691/buy": "2026-12-16T11:31:05+02:00",
     "https://www.piletimaailm.com/performances/153939/buy": "2026-12-16T15:30:59+02:00",
-    "https://www.piletimaailm.com/performances/155044/buy": "2026-12-16T21:01:18+02:00"
+    "https://www.piletimaailm.com/performances/155044/buy": "2026-12-16T21:01:18+02:00",
+    "https://www.piletimaailm.com/performances/152980/buy": "2026-12-16T22:12:10+02:00",
+    "https://www.piletimaailm.com/performances/154985/buy": "2026-12-16T22:12:10+02:00"
   }
 }
