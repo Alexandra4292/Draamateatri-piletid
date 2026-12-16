@@ -1,11 +1,10 @@
 {
   "last_confirm": "2026-12-16",
   "productions": {
-    "145868": "Caligula",
-    "144945": "Maag",
-    "115138": "Solist",
     "135043": "Ringkäik Eesti Draamateatris",
+    "145868": "Caligula",
     "147827": "Prima facie",
+    "115138": "Solist",
     "149249": "500 aastat sõprust",
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "147876": "Hamlet",
@@ -27,27 +26,6 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "145868|16.12.2026|19:00": {
-      "pid": "145868",
-      "title": "Caligula",
-      "date": "16.12.2026",
-      "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153675/buy"
-    },
-    "144945|16.12.2026|19:00": {
-      "pid": "144945",
-      "title": "Maag",
-      "date": "16.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "115138|16.12.2026|19:00": {
-      "pid": "115138",
-      "title": "Solist",
-      "date": "16.12.2026",
-      "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153940/buy"
-    },
     "135043|17.12.2026|16:00": {
       "pid": "135043",
       "title": "Ringkäik Eesti Draamateatris",
@@ -102,7 +80,7 @@
       "title": "Ühe naise võitlused ja metamorfoosid",
       "date": "19.12.2026",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/152978/buy"
     },
     "132769|11.01.2027|19:00": {
       "pid": "132769",
