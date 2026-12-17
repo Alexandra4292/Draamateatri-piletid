@@ -1,7 +1,6 @@
 {
   "last_confirm": "2026-12-17",
   "productions": {
-    "135043": "Ringkäik Eesti Draamateatris",
     "145868": "Caligula",
     "147827": "Prima facie",
     "115138": "Solist",
@@ -26,13 +25,6 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "135043|17.12.2026|16:00": {
-      "pid": "135043",
-      "title": "Ringkäik Eesti Draamateatris",
-      "date": "17.12.2026",
-      "time": "16:00",
-      "link": null
-    },
     "145868|17.12.2026|19:00": {
       "pid": "145868",
       "title": "Caligula",
