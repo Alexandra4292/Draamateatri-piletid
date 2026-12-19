@@ -1,14 +1,14 @@
 {
   "last_confirm": "2026-12-19",
   "productions": {
-    "147876": "Hamlet",
-    "148203": "Ühe naise võitlused ja metamorfoosid",
     "132769": "Skalpell",
     "145868": "Caligula",
     "147827": "Prima facie",
     "115138": "Solist",
+    "147876": "Hamlet",
     "152226": "Tõde ja õigus",
     "124614": "12 vihast meest",
+    "148203": "Ühe naise võitlused ja metamorfoosid",
     "69885": "Vaimude tund Koidula tänavas",
     "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
@@ -25,20 +25,6 @@
     "135039": "Rahamaa"
   },
   "events": {
-    "147876|19.12.2026|19:00": {
-      "pid": "147876",
-      "title": "Hamlet",
-      "date": "19.12.2026",
-      "time": "19:00",
-      "link": null
-    },
-    "148203|19.12.2026|19:00": {
-      "pid": "148203",
-      "title": "Ühe naise võitlused ja metamorfoosid",
-      "date": "19.12.2026",
-      "time": "19:00",
-      "link": null
-    },
     "132769|11.01.2027|19:00": {
       "pid": "132769",
       "title": "Skalpell",
@@ -58,7 +44,7 @@
       "title": "Prima facie",
       "date": "12.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/155018/buy"
+      "link": null
     },
     "115138|12.01.2027|19:00": {
       "pid": "115138",
@@ -72,7 +58,7 @@
       "title": "Caligula",
       "date": "13.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154976/buy"
+      "link": null
     },
     "147827|13.01.2027|19:00": {
       "pid": "147827",
@@ -142,7 +128,7 @@
       "title": "Erakõnelused",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154981/buy"
+      "link": null
     },
     "124614|19.01.2027|19:00": {
       "pid": "124614",
