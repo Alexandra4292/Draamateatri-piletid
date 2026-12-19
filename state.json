@@ -72,7 +72,7 @@
       "title": "Caligula",
       "date": "13.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154976/buy"
     },
     "147827|13.01.2027|19:00": {
       "pid": "147827",
@@ -142,7 +142,7 @@
       "title": "Erakõnelused",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154981/buy"
     },
     "124614|19.01.2027|19:00": {
       "pid": "124614",
@@ -713,6 +713,7 @@
     "https://www.piletimaailm.com/performances/154959/buy": "2026-12-19T16:20:44+02:00",
     "https://www.piletimaailm.com/performances/155019/buy": "2026-12-19T17:20:45+02:00",
     "https://www.piletimaailm.com/performances/155018/buy": "2026-12-19T18:01:09+02:00",
-    "https://www.piletimaailm.com/performances/154976/buy": "2026-12-19T18:30:59+02:00"
+    "https://www.piletimaailm.com/performances/154976/buy": "2026-12-19T18:30:59+02:00",
+    "https://www.piletimaailm.com/performances/154981/buy": "2026-12-19T18:50:49+02:00"
   }
 }
