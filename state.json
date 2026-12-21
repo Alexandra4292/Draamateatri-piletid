@@ -129,21 +129,21 @@
       "title": "500 aastat sõprust",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154965/buy"
     },
     "124712|18.01.2027|19:00": {
       "pid": "124712",
       "title": "Erakõnelused",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154981/buy"
+      "link": null
     },
     "124614|19.01.2027|19:00": {
       "pid": "124614",
       "title": "12 vihast meest",
       "date": "19.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154959/buy"
+      "link": null
     },
     "147827|19.01.2027|19:00": {
       "pid": "147827",
@@ -164,7 +164,7 @@
       "title": "Võõrad",
       "date": "20.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/155079/buy"
+      "link": null
     },
     "122639|21.01.2027|19:00": {
       "pid": "122639",
@@ -709,6 +709,7 @@
     "https://www.piletimaailm.com/performances/156195/buy": "2026-12-21T12:01:18+02:00",
     "https://www.piletimaailm.com/performances/155079/buy": "2026-12-21T13:40:51+02:00",
     "https://www.piletimaailm.com/performances/153939/buy": "2026-12-21T13:40:51+02:00",
-    "https://www.piletimaailm.com/performances/155030/buy": "2026-12-21T13:40:51+02:00"
+    "https://www.piletimaailm.com/performances/155030/buy": "2026-12-21T13:40:51+02:00",
+    "https://www.piletimaailm.com/performances/154965/buy": "2026-12-21T13:51:01+02:00"
   }
 }
