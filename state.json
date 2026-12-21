@@ -10,6 +10,7 @@
     "124614": "12 vihast meest",
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "69885": "Vaimude tund Koidula tänavas",
+    "156194": "Jüri Järvet: Iga toll kuningas",
     "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
     "122639": "Café Théâtral",
@@ -115,6 +116,13 @@
       "date": "16.01.2027",
       "time": "19:00",
       "link": null
+    },
+    "156194|17.01.2027|18:00": {
+      "pid": "156194",
+      "title": "Jüri Järvet: Iga toll kuningas",
+      "date": "17.01.2027",
+      "time": "18:00",
+      "link": "https://www.piletimaailm.com/performances/156195/buy"
     },
     "149249|18.01.2027|19:00": {
       "pid": "149249",
@@ -699,6 +707,7 @@
     "https://www.piletimaailm.com/performances/155019/buy": "2026-12-19T22:01:09+02:00",
     "https://www.piletimaailm.com/performances/155018/buy": "2026-12-19T18:01:09+02:00",
     "https://www.piletimaailm.com/performances/154976/buy": "2026-12-20T09:10:48+02:00",
-    "https://www.piletimaailm.com/performances/154981/buy": "2026-12-19T18:50:49+02:00"
+    "https://www.piletimaailm.com/performances/154981/buy": "2026-12-19T18:50:49+02:00",
+    "https://www.piletimaailm.com/performances/156195/buy": "2026-12-21T12:01:18+02:00"
   }
 }
