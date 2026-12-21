@@ -164,7 +164,7 @@
       "title": "Võõrad",
       "date": "20.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/155079/buy"
     },
     "122639|21.01.2027|19:00": {
       "pid": "122639",
@@ -199,7 +199,7 @@
       "title": "Solist",
       "date": "22.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/153939/buy"
+      "link": null
     },
     "97714|23.01.2027|19:00": {
       "pid": "97714",
@@ -227,7 +227,7 @@
       "title": "Hamlet",
       "date": "25.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154986/buy"
     },
     "121675|25.01.2027|19:00": {
       "pid": "121675",
@@ -710,6 +710,7 @@
     "https://www.piletimaailm.com/performances/155079/buy": "2026-12-21T13:40:51+02:00",
     "https://www.piletimaailm.com/performances/153939/buy": "2026-12-21T13:40:51+02:00",
     "https://www.piletimaailm.com/performances/155030/buy": "2026-12-21T13:40:51+02:00",
-    "https://www.piletimaailm.com/performances/154965/buy": "2026-12-21T13:51:01+02:00"
+    "https://www.piletimaailm.com/performances/154965/buy": "2026-12-21T13:51:01+02:00",
+    "https://www.piletimaailm.com/performances/154986/buy": "2026-12-21T15:10:53+02:00"
   }
 }
