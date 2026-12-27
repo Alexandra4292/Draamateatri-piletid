@@ -1,13 +1,52 @@
 {
   "last_confirm": "2026-12-27",
   "productions": {
+    "132769": "Skalpell",
+    "145868": "Caligula",
+    "147827": "Prima facie",
     "115138": "Solist",
+    "147876": "Hamlet",
+    "152226": "Tõde ja õigus",
+    "124614": "12 vihast meest",
     "148203": "Ühe naise võitlused ja metamorfoosid",
     "69885": "Vaimude tund Koidula tänavas",
+    "156194": "Jüri Järvet: Iga toll kuningas",
+    "149249": "500 aastat sõprust",
     "124712": "Erakõnelused",
-    "130852": "B-koondis"
+    "122639": "Café Théâtral",
+    "121675": "Võõrad",
+    "97714": "Lehman Brothers",
+    "142130": "Kõrvaltegelased",
+    "57427": "Pangalaen",
+    "153943": "Mets",
+    "130852": "B-koondis",
+    "141493": "Ükskord Liibanonis",
+    "143097": "Eneseabiõpik",
+    "155163": "Lavalised segadused",
+    "135039": "Rahamaa"
   },
   "events": {
+    "132769|11.01.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "11.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "145868|12.01.2027|19:00": {
+      "pid": "145868",
+      "title": "Caligula",
+      "date": "12.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147827|12.01.2027|19:00": {
+      "pid": "147827",
+      "title": "Prima facie",
+      "date": "12.01.2027",
+      "time": "19:00",
+      "link": null
+    },
     "115138|12.01.2027|19:00": {
       "pid": "115138",
       "title": "Solist",
@@ -15,10 +54,52 @@
       "time": "19:00",
       "link": null
     },
+    "145868|13.01.2027|19:00": {
+      "pid": "145868",
+      "title": "Caligula",
+      "date": "13.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147827|13.01.2027|19:00": {
+      "pid": "147827",
+      "title": "Prima facie",
+      "date": "13.01.2027",
+      "time": "19:00",
+      "link": null
+    },
     "115138|13.01.2027|19:00": {
       "pid": "115138",
       "title": "Solist",
       "date": "13.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147876|14.01.2027|19:00": {
+      "pid": "147876",
+      "title": "Hamlet",
+      "date": "14.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "132769|14.01.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "14.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "152226|15.01.2027|19:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "15.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "124614|16.01.2027|19:00": {
+      "pid": "124614",
+      "title": "12 vihast meest",
+      "date": "16.01.2027",
       "time": "19:00",
       "link": null
     },
@@ -36,6 +117,20 @@
       "time": "19:00",
       "link": null
     },
+    "156194|17.01.2027|18:00": {
+      "pid": "156194",
+      "title": "Jüri Järvet: Iga toll kuningas",
+      "date": "17.01.2027",
+      "time": "18:00",
+      "link": "https://www.piletimaailm.com/performances/156195/buy"
+    },
+    "149249|18.01.2027|19:00": {
+      "pid": "149249",
+      "title": "500 aastat sõprust",
+      "date": "18.01.2027",
+      "time": "19:00",
+      "link": null
+    },
     "124712|18.01.2027|19:00": {
       "pid": "124712",
       "title": "Erakõnelused",
@@ -43,10 +138,73 @@
       "time": "19:00",
       "link": null
     },
+    "124614|19.01.2027|19:00": {
+      "pid": "124614",
+      "title": "12 vihast meest",
+      "date": "19.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147827|19.01.2027|19:00": {
+      "pid": "147827",
+      "title": "Prima facie",
+      "date": "19.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "122639|20.01.2027|19:00": {
+      "pid": "122639",
+      "title": "Café Théâtral",
+      "date": "20.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "121675|20.01.2027|19:00": {
+      "pid": "121675",
+      "title": "Võõrad",
+      "date": "20.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "122639|21.01.2027|19:00": {
+      "pid": "122639",
+      "title": "Café Théâtral",
+      "date": "21.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "121675|21.01.2027|19:00": {
+      "pid": "121675",
+      "title": "Võõrad",
+      "date": "21.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "97714|22.01.2027|19:00": {
+      "pid": "97714",
+      "title": "Lehman Brothers",
+      "date": "22.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "142130|22.01.2027|19:00": {
+      "pid": "142130",
+      "title": "Kõrvaltegelased",
+      "date": "22.01.2027",
+      "time": "19:00",
+      "link": null
+    },
     "115138|22.01.2027|19:00": {
       "pid": "115138",
       "title": "Solist",
       "date": "22.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "97714|23.01.2027|19:00": {
+      "pid": "97714",
+      "title": "Lehman Brothers",
+      "date": "23.01.2027",
       "time": "19:00",
       "link": null
     },
@@ -64,10 +222,52 @@
       "time": "19:00",
       "link": null
     },
+    "147876|25.01.2027|19:00": {
+      "pid": "147876",
+      "title": "Hamlet",
+      "date": "25.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "121675|25.01.2027|19:00": {
+      "pid": "121675",
+      "title": "Võõrad",
+      "date": "25.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147876|26.01.2027|19:00": {
+      "pid": "147876",
+      "title": "Hamlet",
+      "date": "26.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "142130|26.01.2027|19:00": {
+      "pid": "142130",
+      "title": "Kõrvaltegelased",
+      "date": "26.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "149249|27.01.2027|19:00": {
+      "pid": "149249",
+      "title": "500 aastat sõprust",
+      "date": "27.01.2027",
+      "time": "19:00",
+      "link": null
+    },
     "148203|27.01.2027|19:00": {
       "pid": "148203",
       "title": "Ühe naise võitlused ja metamorfoosid",
       "date": "27.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "57427|28.01.2027|19:00": {
+      "pid": "57427",
+      "title": "Pangalaen",
+      "date": "28.01.2027",
       "time": "19:00",
       "link": null
     },
@@ -76,6 +276,34 @@
       "title": "Vaimude tund Koidula tänavas",
       "date": "28.01.2027",
       "time": "19:00",
+      "link": null
+    },
+    "152226|29.01.2027|19:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "29.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "153943|29.01.2027|19:00": {
+      "pid": "153943",
+      "title": "Mets",
+      "date": "29.01.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "152226|30.01.2027|12:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "30.01.2027",
+      "time": "12:00",
+      "link": null
+    },
+    "153943|30.01.2027|12:00": {
+      "pid": "153943",
+      "title": "Mets",
+      "date": "30.01.2027",
+      "time": "12:00",
       "link": null
     },
     "130852|01.02.2027|19:00": {
@@ -92,6 +320,13 @@
       "time": "19:00",
       "link": null
     },
+    "145868|02.02.2027|19:00": {
+      "pid": "145868",
+      "title": "Caligula",
+      "date": "02.02.2027",
+      "time": "19:00",
+      "link": null
+    },
     "124712|02.02.2027|19:00": {
       "pid": "124712",
       "title": "Erakõnelused",
@@ -99,10 +334,94 @@
       "time": "19:00",
       "link": null
     },
+    "145868|03.02.2027|19:00": {
+      "pid": "145868",
+      "title": "Caligula",
+      "date": "03.02.2027",
+      "time": "19:00",
+      "link": null
+    },
     "124712|03.02.2027|19:00": {
       "pid": "124712",
       "title": "Erakõnelused",
       "date": "03.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147876|04.02.2027|19:00": {
+      "pid": "147876",
+      "title": "Hamlet",
+      "date": "04.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "121675|04.02.2027|19:00": {
+      "pid": "121675",
+      "title": "Võõrad",
+      "date": "04.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "149249|05.02.2027|19:00": {
+      "pid": "149249",
+      "title": "500 aastat sõprust",
+      "date": "05.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147827|05.02.2027|19:00": {
+      "pid": "147827",
+      "title": "Prima facie",
+      "date": "05.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "152226|06.02.2027|19:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "06.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "57427|06.02.2027|19:00": {
+      "pid": "57427",
+      "title": "Pangalaen",
+      "date": "06.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "141493|08.02.2027|19:00": {
+      "pid": "141493",
+      "title": "Ükskord Liibanonis",
+      "date": "08.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "132769|08.02.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "08.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "141493|09.02.2027|19:00": {
+      "pid": "141493",
+      "title": "Ükskord Liibanonis",
+      "date": "09.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "142130|09.02.2027|19:00": {
+      "pid": "142130",
+      "title": "Kõrvaltegelased",
+      "date": "09.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "124614|10.02.2027|19:00": {
+      "pid": "124614",
+      "title": "12 vihast meest",
+      "date": "10.02.2027",
       "time": "19:00",
       "link": null
     },
@@ -120,6 +439,13 @@
       "time": "19:00",
       "link": null
     },
+    "124614|11.02.2027|19:00": {
+      "pid": "124614",
+      "title": "12 vihast meest",
+      "date": "11.02.2027",
+      "time": "19:00",
+      "link": null
+    },
     "148203|11.02.2027|19:00": {
       "pid": "148203",
       "title": "Ühe naise võitlused ja metamorfoosid",
@@ -134,10 +460,108 @@
       "time": "19:00",
       "link": null
     },
+    "149249|12.02.2027|19:00": {
+      "pid": "149249",
+      "title": "500 aastat sõprust",
+      "date": "12.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "147827|12.02.2027|19:00": {
+      "pid": "147827",
+      "title": "Prima facie",
+      "date": "12.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "143097|13.02.2027|19:00": {
+      "pid": "143097",
+      "title": "Eneseabiõpik",
+      "date": "13.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "142130|13.02.2027|19:00": {
+      "pid": "142130",
+      "title": "Kõrvaltegelased",
+      "date": "13.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "97714|16.02.2027|19:00": {
+      "pid": "97714",
+      "title": "Lehman Brothers",
+      "date": "16.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "153943|16.02.2027|19:00": {
+      "pid": "153943",
+      "title": "Mets",
+      "date": "16.02.2027",
+      "time": "19:00",
+      "link": null
+    },
     "115138|16.02.2027|19:00": {
       "pid": "115138",
       "title": "Solist",
       "date": "16.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "97714|17.02.2027|19:00": {
+      "pid": "97714",
+      "title": "Lehman Brothers",
+      "date": "17.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "142130|17.02.2027|19:00": {
+      "pid": "142130",
+      "title": "Kõrvaltegelased",
+      "date": "17.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "57427|18.02.2027|19:00": {
+      "pid": "57427",
+      "title": "Pangalaen",
+      "date": "18.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "132769|19.02.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "19.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "155163|20.02.2027|19:00": {
+      "pid": "155163",
+      "title": "Lavalised segadused",
+      "date": "20.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "132769|20.02.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "20.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "155163|22.02.2027|19:00": {
+      "pid": "155163",
+      "title": "Lavalised segadused",
+      "date": "22.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "132769|22.02.2027|19:00": {
+      "pid": "132769",
+      "title": "Skalpell",
+      "date": "22.02.2027",
       "time": "19:00",
       "link": null
     },
@@ -148,10 +572,45 @@
       "time": "19:00",
       "link": null
     },
+    "147876|23.02.2027|19:00": {
+      "pid": "147876",
+      "title": "Hamlet",
+      "date": "23.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "121675|23.02.2027|19:00": {
+      "pid": "121675",
+      "title": "Võõrad",
+      "date": "23.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "143097|25.02.2027|19:00": {
+      "pid": "143097",
+      "title": "Eneseabiõpik",
+      "date": "25.02.2027",
+      "time": "19:00",
+      "link": null
+    },
     "130852|25.02.2027|19:00": {
       "pid": "130852",
       "title": "B-koondis",
       "date": "25.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "152226|26.02.2027|19:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "26.02.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "153943|26.02.2027|19:00": {
+      "pid": "153943",
+      "title": "Mets",
+      "date": "26.02.2027",
       "time": "19:00",
       "link": null
     },
@@ -161,12 +620,90 @@
       "date": "27.02.2027",
       "time": "12:00",
       "link": null
+    },
+    "152226|06.03.2027|19:00": {
+      "pid": "152226",
+      "title": "Tõde ja õigus",
+      "date": "06.03.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|05.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "05.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|10.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "10.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|11.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "11.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|12.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "12.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|14.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "14.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|15.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "15.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|17.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "17.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|18.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "18.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|20.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "20.05.2027",
+      "time": "19:00",
+      "link": null
+    },
+    "135039|21.05.2027|19:00": {
+      "pid": "135039",
+      "title": "Rahamaa",
+      "date": "21.05.2027",
+      "time": "19:00",
+      "link": null
     }
   },
   "notified": {
     "https://www.piletimaailm.com/performances/154975/buy": "2026-12-26T15:10:49+02:00",
     "https://www.piletimaailm.com/performances/155018/buy": "2026-12-26T17:01:16+02:00",
     "https://www.piletimaailm.com/performances/154976/buy": "2026-12-26T17:01:16+02:00",
-    "https://www.piletimaailm.com/performances/155023/buy": "2026-12-26T17:01:16+02:00"
+    "https://www.piletimaailm.com/performances/155023/buy": "2026-12-26T17:01:16+02:00",
+    "https://www.piletimaailm.com/performances/156195/buy": "2026-12-27T06:11:00+02:00"
   }
 }
