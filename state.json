@@ -87,7 +87,7 @@
       "title": "Skalpell",
       "date": "14.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/155023/buy"
+      "link": null
     },
     "152226|15.01.2027|19:00": {
       "pid": "152226",
@@ -101,14 +101,14 @@
       "title": "12 vihast meest",
       "date": "16.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154958/buy"
+      "link": null
     },
     "148203|16.01.2027|19:00": {
       "pid": "148203",
       "title": "Ühe naise võitlused ja metamorfoosid",
       "date": "16.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/155044/buy"
+      "link": null
     },
     "69885|16.01.2027|19:00": {
       "pid": "69885",
@@ -129,14 +129,14 @@
       "title": "500 aastat sõprust",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154965/buy"
     },
     "124712|18.01.2027|19:00": {
       "pid": "124712",
       "title": "Erakõnelused",
       "date": "18.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154981/buy"
     },
     "124614|19.01.2027|19:00": {
       "pid": "124614",
@@ -157,14 +157,14 @@
       "title": "Café Théâtral",
       "date": "20.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/154957/buy"
     },
     "121675|20.01.2027|19:00": {
       "pid": "121675",
       "title": "Võõrad",
       "date": "20.01.2027",
       "time": "19:00",
-      "link": null
+      "link": "https://www.piletimaailm.com/performances/155079/buy"
     },
     "122639|21.01.2027|19:00": {
       "pid": "122639",
@@ -241,7 +241,7 @@
       "title": "Hamlet",
       "date": "26.01.2027",
       "time": "19:00",
-      "link": "https://www.piletimaailm.com/performances/154987/buy"
+      "link": null
     },
     "142130|26.01.2027|19:00": {
       "pid": "142130",
@@ -716,6 +716,7 @@
     "https://www.piletimaailm.com/performances/155079/buy": "2026-12-28T09:01:21+02:00",
     "https://www.piletimaailm.com/performances/154966/buy": "2026-12-28T09:10:49+02:00",
     "https://www.piletimaailm.com/performances/154987/buy": "2026-12-28T09:20:48+02:00",
-    "https://www.piletimaailm.com/performances/154958/buy": "2026-12-28T09:31:21+02:00"
+    "https://www.piletimaailm.com/performances/154958/buy": "2026-12-28T09:31:21+02:00",
+    "https://www.piletimaailm.com/performances/154981/buy": "2026-12-28T09:50:45+02:00"
   }
 }
